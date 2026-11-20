@@ -2,6 +2,9 @@
 
 Two lightweight agent skills for building more secure AI-assisted software:
 
+**These skills are made for vibe coders. If you aren't a vibe coder, don't use
+them.**
+
 - **Forge** helps an agent apply secure coding practices at the start of a task.
 - **Specter** reviews changes for security risks after implementation, or
   performs a broader review when asked.
